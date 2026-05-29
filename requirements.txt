@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+tabpfn
+torch
